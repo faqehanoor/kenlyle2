@@ -1,0 +1,5 @@
+type,file,line,detail,snippet
+HIGH - SQL Injection,downloads/contact-form-7/wp-contact-form-7.php,123,$wpdb->query(,"$wpdb->query( ""SELECT * FROM {$wpdb->prefix}cf7_data WHERE id="" . $_GET['id'] );"
+HIGH - SQL Injection,downloads/another-plugin/includes/admin.php,88,Possible string concat with user input,"$sql = ""DELETE FROM table WHERE name='"" . $_POST['username'] . ""'"";"
+HIGH - SQL Injection,downloads/vulnerable-gallery/gallery.php,201,$wpdb->get_results(,"$results = $wpdb->get_results( ""SELECT * FROM gallery WHERE gid = "" . $_REQUEST['gid'] );"
+MEDIUM - Data Exposure,downloads/custom-login/custom-login.php,77,Direct echo of $_POST without sanitization,"echo ""Welcome, "" . $_POST['user'];"
